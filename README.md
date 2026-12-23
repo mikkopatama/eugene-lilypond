@@ -2,6 +2,8 @@
 
 Eugene is a music font modelled on French engraving from about 1890–1910, mainly the editions of E. Fromont. This package contains the version for [LilyPond](https://lilypond.org). The SMuFL version for Dorico, MuseScore and other notation software is in the main [Eugene repository](https://github.com/mikkopatama/eugenefont).
 
+<img src="ClairdeLuneEugeneLilypond.png" />
+
 **Status: beta.** Common notation is covered, but the font is not a complete replacement for Emmentaler, LilyPond's default. See [Coverage](#coverage).
 
 [Clair de Lune.pdf](Clair%20de%20Lune.pdf) shows the first page of Debussy's piece, set with Eugene after the Fromont edition. Its text fonts, Roman Ionic and Nepomuk, are not included.
