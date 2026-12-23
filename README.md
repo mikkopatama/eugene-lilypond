@@ -73,7 +73,7 @@ The font has 273 of the 663 glyphs in LilyPond 2.26's Emmentaler. LilyPond does 
 
 ## Reporting problems
 
-Report problems in the [issue tracker](https://github.com/mikkopatama/eugenefont/issues). Include the LilyPond version and a short example that shows the problem.
+Report problems in the [issue tracker](https://github.com/mikkopatama/eugene-lilypond/issues). Include the LilyPond version and a short example that shows the problem.
 
 ## License
 
