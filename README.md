@@ -6,6 +6,8 @@ Eugene is a music font modelled on French engraving from about 1890–1910, main
 
 [Clair de Lune.pdf](Clair%20de%20Lune.pdf) shows the first page of Debussy's piece, set with Eugene after the Fromont edition. Its text fonts, Roman Ionic and Nepomuk, are not included.
 
+**Eugene for LilyPond is an official version of [Eugene](https://github.com/mikkopatama/eugenefont), published by the same author under the reserved font name.**
+
 ## Requirements
 
 LilyPond 2.26. Version 2.24 is not supported: time signature and tuplet numerals do not display correctly.
