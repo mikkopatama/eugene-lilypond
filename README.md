@@ -10,6 +10,8 @@ Eugene is a music font modelled on French engraving from about 1890–1910, main
 
 **Eugene for LilyPond is an official version of [Eugene](https://github.com/mikkopatama/eugenefont), published by the same author under the reserved font name.**
 
+**EugeneText.otf** that you'll find from the original Eugene repository **[is not a serif style text font](http://smufl.formats.music/latest/specification/scoring-vs-text-applications.html)**. If you are looking for good text fonts for pairing with Eugene for Lilypond, consider checking out Nepomuk, Old Music Standard or Splentino. From commercial alternatives, Roman Ionic fits the style especially well.
+
 ## Requirements
 
 LilyPond 2.26. Version 2.24 is not supported: time signature and tuplet numerals do not display correctly.
